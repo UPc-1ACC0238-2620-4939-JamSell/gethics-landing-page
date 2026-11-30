@@ -482,3 +482,9 @@ footer{padding:72px 0 0; background:#1A1415; color:rgba(255,255,255,.72);}
   .float, .float-slow{animation:none;}
   .btn, .card, .segment-card, .model-card, .how-card, .testi, .team-card, .showcase-item, .compare-card{transition:none;}
 }
+
+/* Video About the Team */
+.team-video{max-width:880px; margin:56px auto 0; text-align:center;}
+.team-video h3{font-size:1.3rem; color:var(--primary-dark); margin-bottom:18px;}
+.team-video video{width:100%; aspect-ratio:16/9; background:#111; border-radius:18px; box-shadow:0 18px 40px rgba(78,27,30,.22); display:block;}
+@media (max-width:600px){.team-video{margin-top:40px;} .team-video video{border-radius:12px;}}
