@@ -31,7 +31,7 @@
       <a href="#modelo">Modelo</a>
       <a href="#equipo">Equipo</a>
     </nav>
-    <a class="btn btn-primary nav-cta" href="https://github.com/UPc-1ACC0238-2620-4939-JamSell/gethics-mobile-app/releases/download/v1.0.0/gethics-v1.0.apk">Descargar app</a>
+    <a class="btn btn-primary nav-cta" href="#descargar" data-download>Descargar app</a>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navlinks">
       <span></span><span></span><span></span>
     </button>
@@ -49,7 +49,7 @@
           <h1>Salud y manejo de tu ganado, en <span class="accent">un solo lugar</span></h1>
           <p>Gethics digitaliza el registro de animales, el calendario sanitario y las alertas de tu hato desde el celular — incluso sin conexión a internet.</p>
           <div class="hero-ctas">
-            <a class="btn btn-primary" href="https://github.com/UPc-1ACC0238-2620-4939-JamSell/gethics-mobile-app/releases/download/v1.0.0/gethics-v1.0.apk">Descargar app</a>
+            <a class="btn btn-primary" href="#descargar" data-download>Descargar app</a>
             <a class="btn btn-ghost" href="#funcionalidades">Ver funcionalidades</a>
           </div>
           <div class="hero-stats">
@@ -362,7 +362,7 @@
           </div>
           <h3>Para tu hato</h3>
           <p>Suscripción in-app con planes ajustados al tamaño de tu hato, desde pequeños productores hasta operaciones más grandes.</p>
-          <a class="btn btn-outline" href="https://github.com/UPc-1ACC0238-2620-4939-JamSell/gethics-mobile-app/releases/download/v1.0.0/gethics-v1.0.apk">Descargar app</a>
+          <a class="btn btn-outline" href="#descargar" data-download>Descargar app</a>
         </div>
         <div class="model-card model-card-dark reveal">
           <div class="icon-circle icon-circle-lg" aria-hidden="true">
@@ -409,10 +409,10 @@
         <div class="cta-copy">
           <h2>Empieza a gestionar la salud de tu ganado hoy</h2>
           <p>Registra tu hato, programa vacunas y recibe alertas desde tu celular, incluso sin señal.</p>
-          <p class="cta-note">Disponible para Android · versión 1.0.0 (APK de 43.7 MB)</p>
+          <p class="cta-note">Disponible para Android · app del ganadero (v1.1.0) y app del veterinario en Flutter (v1.0.0)</p>
         </div>
         <div class="cta-actions">
-          <a class="btn btn-white" href="https://github.com/UPc-1ACC0238-2620-4939-JamSell/gethics-mobile-app/releases/download/v1.0.0/gethics-v1.0.apk">Descargar app</a>
+          <a class="btn btn-white" href="#descargar" data-download>Descargar app</a>
           <a class="btn btn-ghost" href="#contacto">Conversemos</a>
         </div>
       </div>
@@ -451,6 +451,24 @@
     <span>Proyecto académico — Universidad Peruana de Ciencias Aplicadas</span>
   </div>
 </footer>
+
+<dialog class="download-dialog" id="downloadDialog" aria-labelledby="downloadTitle">
+  <button type="button" class="download-close" data-download-close aria-label="Cerrar">&times;</button>
+  <h3 id="downloadTitle">¿Qué versión quieres descargar?</h3>
+  <p class="download-intro">Las dos son para Android y se pueden instalar juntas en el mismo celular.</p>
+  <div class="download-options">
+    <a class="download-option" href="https://github.com/UPc-1ACC0238-2620-4939-JamSell/gethics-mobile-app/releases/download/v1.1.0/gethics-v1.1.apk">
+      <span class="download-tag">Android</span>
+      <strong>Gethics · Ganadero</strong>
+      <small>Hato, calendario sanitario, finanzas, reportes e IoT · v1.1.0 · 65.7 MB</small>
+    </a>
+    <a class="download-option" href="https://github.com/UPc-1ACC0238-2620-4939-JamSell/gethics-flutter-app/releases/download/v1.0.0/gethics-veterinario-v1.0.apk">
+      <span class="download-tag">Flutter</span>
+      <strong>Gethics Vet · Veterinario</strong>
+      <small>Clientes, historial clínico, QR y alertas sanitarias · v1.0.0 · 71.5 MB</small>
+    </a>
+  </div>
+</dialog>
 
 <script src="script.js"></script>
 </body>

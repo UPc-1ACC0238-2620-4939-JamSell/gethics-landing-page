@@ -85,3 +85,21 @@ if (statNums.length) {
     statNums.forEach((el) => animateCount(el));
   }
 }
+
+// Download picker: choose the Android (ganadero) or Flutter (veterinario) APK
+const downloadDialog = document.getElementById('downloadDialog');
+if (downloadDialog && typeof downloadDialog.showModal === 'function') {
+  document.querySelectorAll('[data-download]').forEach((btn) => {
+    btn.addEventListener('click', (event) => {
+      event.preventDefault();
+      downloadDialog.showModal();
+    });
+  });
+  downloadDialog.querySelector('[data-download-close]').addEventListener('click', () => downloadDialog.close());
+  downloadDialog.addEventListener('click', (event) => {
+    if (event.target === downloadDialog) downloadDialog.close();
+  });
+  downloadDialog.querySelectorAll('.download-option').forEach((link) => {
+    link.addEventListener('click', () => downloadDialog.close());
+  });
+}
